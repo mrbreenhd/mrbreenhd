@@ -19,7 +19,7 @@ I'm Ciaran, I'm no expert, just enjoy exploring random ideas.
 ![Typescript](https://img.shields.io/badge/-typescript-black?style=flat-square&logo=typescript)
 
 ## Stats:
-<p align="center">
-  <img height="200px" src="https://github-stats.rosterbuddy.org/api?username=mrbreenhd&count_private=true&show_icons=true&include_all_commits=true&theme=dark"/>
-  <img height="200px" src="https://github-stats.rosterbuddy.org/api/top-langs/?username=mrbreenhd&layout=compact&count_private=true&show_icons=true&include_all_commits=true&theme=dark"/>
-</p>
+##<p align="center">
+##  <img height="200px" src="https://github-stats.rosterbuddy.org/api?username=mrbreenhd&count_private=true&show_icons=true&include_all_commits=true&theme=dark"/>
+##  <img height="200px" src="https://github-stats.rosterbuddy.org/api/top-langs/?username=mrbreenhd&layout=compact&count_private=true&show_icons=true&include_all_commits=true&theme=dark"/>
+##</p>
